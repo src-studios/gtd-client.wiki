@@ -1,8 +1,8 @@
 <details><summary>Design Docs</summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;[Page 2](#)
+&nbsp;&nbsp;&nbsp;&nbsp;[Fundação](https://github.com/src-studios/gtd-client/wiki/Fundação)
 <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;[Page 3](#)
+&nbsp;&nbsp;&nbsp;&nbsp;[Quadro de Tarefas](#)
 
 </details>
 <details><summary>Documentations</summary>
