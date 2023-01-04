@@ -2,7 +2,7 @@
 
 # 2: Cenários
 
-# 3: Visão Geral do Design
+# 3: Visão Geral do Projeto
 
 # 4: Escopo do Projeto
 
