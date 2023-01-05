@@ -10,3 +10,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Home](#)
 
 </details>
+<details><summary>Onboarding</summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;[Home](#)
+
+</details>
