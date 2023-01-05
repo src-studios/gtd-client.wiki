@@ -30,12 +30,12 @@ A definir via Refinamento Técnico.
 A definir. Buscar inspiração através de uma dinâmica [crazy eights](https://www.alura.com.br/artigos/crazy-eights-uma-tecnica-rapida-e-visual-para-explorar-ideias-com-seu-time?gclid=CjwKCAiAh9qdBhAOEiwAvxIokwjGTPKfR4kRrt3SDv414FcaQJynNc4nPWVDLP117ci-AnIcpi2P9BoC4XEQAvD_BwE).
 
 # 8: Requisitos Não Funcionais
-RNF1: Será desenvolvido em NodeJS;
-RNF2: Será utilizada a linguagem JavaScript;
-RNF3: Será utilizado ReactJS como biblioteca de componentes reativos;
-RNF4: Será utilizado Ant Design como biblioteca de interface de usuário;
-RNF5: Será utilizado PrismaJS como biblioteca de ORM;
-RNF6: Será utilizado PostgreSQL como banco de dados.
+* **RNF1**: Será desenvolvido em NodeJS;
+* **RNF2**: Será utilizada a linguagem JavaScript;
+* **RNF3**: Será utilizado ReactJS como biblioteca de componentes reativos;
+* **RNF4**: Será utilizado Ant Design como biblioteca de interface de usuário;
+* **RNF5**: Será utilizado PrismaJS como biblioteca de ORM;
+* **RNF6**: Será utilizado PostgreSQL como banco de dados.
 
 # 9: Testes Realizados
 Não é aplicável.
