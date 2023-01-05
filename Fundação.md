@@ -10,15 +10,11 @@ Com o nosso aplicativo GTD, nossos usuários terão a possibilidade de organizar
 ![image](https://user-images.githubusercontent.com/33067373/210883174-970f22f6-7668-4ac5-aee8-1edb07b8ac88.png)
 
 # 4: Escopo do Projeto
-O quadro de tarefas consistirá numa grade de expansão dinâmica, isto é, permitirá a inserção de novas linhas e de novas colunas em tempo de execução.
-
-Uma tarefa consistirá num card o qual poderá ser editado através de um modal.
-
-A inserção de uma nova tarefa acontecerá através de um botão de adição em local estratégico (a definir) que abrirá o mesmo modal de edição citado anteriormente e enviará a tarefa para a coluna de entrada.
-
-Cada tarefa poderá transitar no quadro via “Drag and Drop”.
-
-A finalização de uma tarefa resultará na eliminação desta tarefa no quadro.
+1. O quadro de tarefas consistirá numa grade de expansão dinâmica, isto é, permitirá a inserção de novas linhas e de novas colunas em tempo de execução.
+2. Uma tarefa consistirá num card o qual poderá ser editado através de um modal.
+3. A inserção de uma nova tarefa acontecerá através de um botão de adição em local estratégico (a definir) que abrirá o mesmo modal de edição citado anteriormente e enviará a tarefa para a coluna de entrada.
+4. Cada tarefa poderá transitar no quadro via “Drag and Drop”.
+5. A finalização de uma tarefa resultará na eliminação desta tarefa no quadro.
 
 # 5: Estrutura do Projeto
 A definir via Refinamento Técnico.
